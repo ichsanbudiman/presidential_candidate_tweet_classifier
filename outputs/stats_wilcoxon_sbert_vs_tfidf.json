@@ -1,0 +1,20 @@
+{
+  "test": "wilcoxon",
+  "models": [
+    "sbert",
+    "tfidf"
+  ],
+  "means": {
+    "sbert": 0.8783407693029137,
+    "tfidf": 0.8999228658902722
+  },
+  "wilcoxon": {
+    "statistic": 0.0,
+    "p_value": 3.896559845095909e-18
+  },
+  "diff": {
+    "mean_y_minus_x": 0.021582096587358414,
+    "median_y_minus_x": 0.022532433648149996
+  },
+  "cliffs_delta_y_vs_x": 1.0
+}
