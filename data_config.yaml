@@ -1,0 +1,8 @@
+datasets:
+  - {label: ANIES,   path: ./data/anies.csv}
+  - {label: PRABOWO, path: ./data/prabowo.csv}
+  - {label: GANJAR,  path: ./data/ganjar.csv}
+text_column: text
+test_size: 0.15
+val_size: 0.15
+

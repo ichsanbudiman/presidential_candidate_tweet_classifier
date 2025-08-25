@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+       ANIES      0.905     0.902     0.904      1329
+      GANJAR      0.877     0.879     0.878      1176
+     PRABOWO      0.839     0.840     0.840      1013
+
+    accuracy                          0.877      3518
+   macro avg      0.874     0.874     0.874      3518
+weighted avg      0.877     0.877     0.877      3518
